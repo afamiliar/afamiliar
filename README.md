@@ -1,10 +1,14 @@
 Hi 👋 My name is Ariana Familiar
 ================================
 
-Senior Data Scientist & Medical Imaging Technical Lead at the Children's Hospital of Philadelphia (CHOP)
+SVP of Technology at Centile Bio | AI/ML, Medical Imaging & Clinical Translation
 ---------------------------------------------------------------------------------
 
-Real-time diagnostics and AI/ML-based analytics in healthcare is currently met with significant challenges in scalability, generalizability, and accessibility of data, platforms and tools. My mission is to break-down these silos by developing large-scale data repositories and cloud-based workflows that ultimately result in an efficient and streamlined end-to-end data and AI/ML model lifecycle. In parallel with this I utilize this data and high-compute infrastructure to develop predictive models that can be translated back to the hospital and leveraged by clinicians to advance patient treatments and outcomes. This work is primarily based in pediatric neuro-oncology and neuro-radiology (brain cancer in children), and utilizes Radiology imaging data (brain scans) and their combination with other -omic and clinical data types. I have a PhD in Cognitive Neuroscience (Univ of Pennsylvania) and a passion for all things big data, AI/ML, and imaging.
+I build and lead the development of AI/ML technologies that bridge scientific discovery and clinical application. My work spans medical imaging, quantitative biomarkers, cloud-native architecture, data engineering, MLOps, and clinical AI deployment.
+
+At Centile Bioscience, I lead technology strategy and engineering to transform routine medical imaging into actionable insights for precision medicine, clinical decision-making, and therapeutic development. Previously, I led medical imaging technology and data science initiatives at the Children's Hospital of Philadelphia (CHOP), with a focus on large-scale imaging analytics and pediatric neuro-oncology.
+
+I hold a PhD in Cognitive Neuroscience from the University of Pennsylvania and am passionate about scalable, reproducible, and clinically meaningful AI.
 
 * 🌍  I'm based in Philadelphia
 
